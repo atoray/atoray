@@ -3,7 +3,7 @@
 
 ### Professional Summary
 
-My name is Raymond Ato Ghanney, a software developer with a broad range of technical skills, particularly in backend development, data structures and algorithms, and information systems.
+My name is Raymond Ato Ghanney, a software developer with a broad range of technical skills, particularly in backend development, data structures and algorithms, and databases.
 
 I am currently a sophomore at the University of Education, Winneba, pursuing a Bachelor of Science in Information and Communication Technology Education.
 
@@ -13,7 +13,6 @@ My expertise lies in backend development, with a focus on Spring Boot, Express.j
 
 - **Backend Development** — Building efficient, scalable, and maintainable server-side applications.
 - **Frontend Development** — Creating user-friendly and responsive web interfaces.
-- **Data Analysis** — Analyzing and interpreting data to uncover insights and support informed decision-making.
 
 ### Backend Technologies
 
